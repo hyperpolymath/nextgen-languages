@@ -40,7 +40,7 @@ jobs:
 
       - name: Validate DEED manifests
         if: steps.detect.outputs.count > 0
-        uses: hyperpolymath/deed-ecosystem/validate-action@b883049e656a74a4f664f6ca119f7048ba8990d6 # main
+        uses: hyperpolymath/deed-ecosystem/validate-action@3d7121b1c9df380e2776b61aa741b115de45fcaa # main
         with:
           path: '.'
           strict: 'false'
@@ -89,7 +89,7 @@ jobs:
 
       - name: Validate K9 contracts
         if: steps.detect.outputs.k9_count > 0
-        uses: hyperpolymath/k9-ecosystem/validate-action@bf7f5d53f6c3ce6258453e7f502b444b9fad7987 # main
+        uses: hyperpolymath/k9-ecosystem/validate-action@c3b9270670c837ae26a162416648ef194ad1341b # main
         with:
           path: '.'
           strict: 'false'
