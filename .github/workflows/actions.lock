@@ -10,15 +10,15 @@ workflows:
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d'
         - 'actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346'
-        - 'actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9'
-        - 'haskell-actions/setup@0f8e8c99d88aeb3fbfd523f1ef2c6f762d10d64d'
+        - 'actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf'
+        - 'haskell-actions/setup@32491538473d282b03c60123adbd44def9677079'
     '.github/workflows/codeql.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'github/codeql-action@819595899d1cfe1cc8699600736abce75d59edb3'
+        - 'github/codeql-action@536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
     '.github/workflows/dogfood-gate.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'hyperpolymath/deed-ecosystem@3d7121b1c9df380e2776b61aa741b115de45fcaa'
-        - 'hyperpolymath/k9-ecosystem@c3b9270670c837ae26a162416648ef194ad1341b'
+        - 'hyperpolymath/deed-ecosystem@0e02a4880013762e92cf5e3f40952bab8a0be412'
+        - 'hyperpolymath/k9-ecosystem@410488f2bc3d8b2539ddf19834b6e1bea9b16ec2'
     '.github/workflows/governance.yml':
         - 'hyperpolymath/standards@469605210e767ee94d1c7a9c13cb6a1d0a78cad1'
     '.github/workflows/hypatia-scan.yml':
@@ -32,7 +32,7 @@ workflows:
     '.github/workflows/pages.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346'
-        - 'actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9'
+        - 'actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf'
     '.github/workflows/push-email-notify.yml':
         - 'hyperpolymath/smtp-notify-action@e384daf6167a7a7567642d6a62060106244d2413'
     '.github/workflows/scorecard.yml':
@@ -67,18 +67,13 @@ dependencies:
         commit: 'sha1-043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
         owner_id: 44036562
         repo_id: 192625955
-    'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f':
-        ref: 'v7.0.0'
-        commit: 'sha1-bbbca2ddaa5d8feaa63e36b76fdaad77386f024f'
-        owner_id: 44036562
-        repo_id: 192625955
-    'actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9':
-        ref: 'v5.0.0'
-        commit: 'sha1-fc324d3547104276b827a68afc52ff2a11cc49c9'
+    'actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf':
+        ref: 'v5.0.1'
+        commit: 'sha1-184611a949513b20f61dfa428290541c8711cfdf'
         owner_id: 44036562
         repo_id: 496012378
         uses:
-            - 'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f'
+            - 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
     'dtolnay/rust-toolchain@6c977a6ca4077a0ceb28ffbe03f59d46e9ac8772':
         ref: 'v1'
         commit: 'sha1-6c977a6ca4077a0ceb28ffbe03f59d46e9ac8772'
@@ -94,9 +89,9 @@ dependencies:
         commit: 'sha1-54075bcc5e249e4758d363f27d099f55d843f124'
         owner_id: 47606891
         repo_id: 331103973
-    'github/codeql-action@819595899d1cfe1cc8699600736abce75d59edb3':
-        ref: 'v4.39.6'
-        commit: 'sha1-819595899d1cfe1cc8699600736abce75d59edb3'
+    'github/codeql-action@536ab0cf61cdc964bbc218ac93b5274e7c297b2c':
+        ref: 'v4.39.7'
+        commit: 'sha1-536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
         owner_id: 9919
         repo_id: 259445878
     'github/codeql-action@cdf488f595d80d6e07e03d4674febd5ab45fa938':
@@ -109,19 +104,19 @@ dependencies:
         commit: 'sha1-db488ddef3bf6cb639b32c2e9a7c0a7ea8271d28'
         owner_id: 9919
         repo_id: 259445878
-    'haskell-actions/setup@0f8e8c99d88aeb3fbfd523f1ef2c6f762d10d64d':
-        ref: 'v2.12.1'
-        commit: 'sha1-0f8e8c99d88aeb3fbfd523f1ef2c6f762d10d64d'
+    'haskell-actions/setup@32491538473d282b03c60123adbd44def9677079':
+        ref: 'v2.13.0'
+        commit: 'sha1-32491538473d282b03c60123adbd44def9677079'
         owner_id: 75048950
         repo_id: 623796603
-    'hyperpolymath/deed-ecosystem@3d7121b1c9df380e2776b61aa741b115de45fcaa':
+    'hyperpolymath/deed-ecosystem@0e02a4880013762e92cf5e3f40952bab8a0be412':
         ref: 'main'
-        commit: 'sha1-3d7121b1c9df380e2776b61aa741b115de45fcaa'
+        commit: 'sha1-0e02a4880013762e92cf5e3f40952bab8a0be412'
         owner_id: 6759885
         repo_id: 1275649586
-    'hyperpolymath/k9-ecosystem@c3b9270670c837ae26a162416648ef194ad1341b':
+    'hyperpolymath/k9-ecosystem@410488f2bc3d8b2539ddf19834b6e1bea9b16ec2':
         ref: 'main'
-        commit: 'sha1-c3b9270670c837ae26a162416648ef194ad1341b'
+        commit: 'sha1-410488f2bc3d8b2539ddf19834b6e1bea9b16ec2'
         owner_id: 6759885
         repo_id: 1275650185
     'hyperpolymath/smtp-notify-action@e384daf6167a7a7567642d6a62060106244d2413':
